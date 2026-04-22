@@ -1,5 +1,3 @@
-# pweb2
-repo de pweb2 2026.1
-
-Aluno: Luis Guilherme Araujo Gurgel do Amaral
+Aluno: Davi Castro do Vale
 Turma: P6 informática
+trabalho jose roberto xd
